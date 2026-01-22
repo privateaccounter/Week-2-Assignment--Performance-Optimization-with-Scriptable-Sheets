@@ -1,2 +1,6 @@
 # Week 2 Assignment: Performance Optimization with Scriptable Sheets
 i nearly used a metaquest tutorial to figure out where the profiler is.
+
+
+For this assignment, I was mildy kerfuffled on what to even measure or how to intentionally make a bad system to improve upon.
+I had eventually settled for a test of that relies on creating 10k fields, and think the methods used are different enough to suffice. Making sense of the profiler was another beast entirely. At the onset, the console generates a speed statement for the lookup's speed, and if you use the aptly named "NotTerrible" scene, you will find an incredibly small time message versus the 113 ms speed of the "Terrible" scene. When actually trying to study the profiler's data, I had come to a realization about a flaw of the "NotTerrible" scene, it will eventually not play nice with the GarbageCollector and cause a data spike as seen in an attached image. If I remove the GarbageCollector from the equation, NotTerrible still wins out, but I am left for cause for concern and eventual problems if I built a better simulation for this lab. The spike is minimal, and likely wouldn't crash a toaster, but it does leave a shadow of a doubt of the quality of what I believe to be a superior method. Problems that the Daniel Kitchen in GMD300 has to deal with, I suppose.  
